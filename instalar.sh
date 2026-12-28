@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# 01_instalar.sh — Instalação dos serviços principais (Apache, PHP, MariaDB)
+# instalar.sh — Instalação dos serviços principais (Apache, PHP, MariaDB)
 # =============================================================================
 
 source "$(dirname "$0")/lib/common.sh"
