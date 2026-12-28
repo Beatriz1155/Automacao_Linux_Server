@@ -8,7 +8,7 @@ Instala e arranca a base do projeto: **Apache**, **PHP** e **MariaDB**. É o pri
 ## Como correr
 
 ```bash
-sudo ./scripts/01_instalar.sh
+sudo ./scripts/instalar.sh
 ```
 
 Tem de ser como **root** (`check_root`). Se não for, para logo com uma mensagem.
