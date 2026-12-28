@@ -1,6 +1,6 @@
-# `Instalar.sh` — Instalação dos serviços principais
+# `instalar.sh` — Instalação dos serviços principais
 
-Ficheiro: `scripts/Instalar.sh`
+Ficheiro: `scripts/instalar.sh`
 
 Instala e arranca a base do projeto: **Apache**, **PHP** e **MariaDB**. É o primeiro script a correr — todos os outros assumem que estes serviços já existem.
 
