@@ -10,10 +10,10 @@ A password do root **não está no código** — passa-se por variável de ambie
 
 ```bash
 # forma 1 — variável de ambiente (recomendada)
-MARIADB_ROOT_PASS='umaPasswordLonga123' sudo -E ./scripts/02_mariadb.sh
+MARIADB_ROOT_PASS='umaPasswordLonga123' sudo -E ./scripts/mariadb.sh
 
 # forma 2 — argumento
-sudo ./scripts/02_mariadb.sh 'umaPasswordLonga123'
+sudo ./scripts/mariadb.sh 'umaPasswordLonga123'
 ```
 
 Se não passar nada, o script para com erro.
