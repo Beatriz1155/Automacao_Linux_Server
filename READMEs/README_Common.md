@@ -9,7 +9,7 @@ Serve para não repetir as mesmas 40 linhas em cada um dos 12 scripts — princ�
 
 ## Como se usa
 
-No topo de cada script (ex.: `scripts/03_rede_firewall.sh`):
+No topo de cada script (ex.: `scripts/rede_firewall.sh`):
 
 ```bash
 #!/usr/bin/env bash
