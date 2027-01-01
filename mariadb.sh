@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =============================================================================
-# 02_mariadb.sh — Configuração segura do MariaDB (não-interativa)
+# mariadb.sh — Configuração segura do MariaDB (não-interativa)
 # =============================================================================
 
 source "$(dirname "$0")/lib/common.sh"
@@ -48,4 +48,4 @@ fi
 
 info "=== [5/5] Estado final ==="
 mariadb -uroot -p"${ROOT_PASS}" -e "SELECT VERSION() AS versao;" 2>/dev/null || true
-ok "Script mariadb concluído."
+ok "Script 02 concluído."
